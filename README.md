@@ -97,6 +97,7 @@ To the extent possible under law, the authors have waived all copyright and rela
 - [bluebox-ng](https://github.com/jesusprubio/bluebox-ng) - Pentesting framework using Node.js powers, focused in VoIP. (public archive)
 - [SigPloit](https://github.com/SigPloiter/SigPloit) - Tool which covers all used SS7, GTP (3G), Diameter (4G) or even SIP protocols for IMS and VoLTE infrastructures.
 - [vsaudit](https://github.com/eurialo/vsaudit) - VoIP security assessment framework.
+- [CUBE Config Health Check](https://iptbuzz.github.io/cube-config-health-check/) - Browser page that checks a Cisco CUBE running config for toll fraud gaps, TLS mistakes and known bugs. The config stays in the browser.
 - [rtpnatscan](https://github.com/kapejod/rtpnatscan) - Tool which tests for [rtpbleed](http://rtpbleed.com) vulnerability.
 - [VIPROY](https://github.com/fozavci/viproy-voipkit) - VoIP pentest framework which can be used with the metasploit-framework.
 - [SIP Proxy](https://sourceforge.net/projects/sipproxy/) - A VoIP security testing tool.
